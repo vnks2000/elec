@@ -1,0 +1,9 @@
+{
+  "robot": "TurtleBotRobo",
+  "components": [
+    {"name": "base_link", "type": "chassis"},
+    {"name": "wheel_left", "type": "motor"},
+    {"name": "wheel_right", "type": "motor"},
+    {"name": "sensor_front", "type": "ultrasonic"}
+  ]
+}

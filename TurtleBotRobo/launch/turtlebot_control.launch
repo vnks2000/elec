@@ -1,0 +1,3 @@
+<launch>
+  <node pkg="TurtleBotRobo" type="new_mov_robo.py" name="motion_controller" output="screen"/>
+</launch>
